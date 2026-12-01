@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-01T05:42:23.945510+00:00",
+  "updated_at_utc": "2026-12-01T20:14:03.111104+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -504,9 +504,9 @@
       "published_records": 0,
       "diagnostic": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'scripts/import_metascribe_singles.py', '--candidate-id', '313ff27047ac']' timed out after 1500 seconds",
       "csv_path": null,
-      "attempts": 2,
-      "last_attempt_utc": "2026-11-27T11:43:02.814102+00:00",
-      "retry_after_utc": "2026-11-27T23:43:02.814123+00:00"
+      "attempts": 3,
+      "last_attempt_utc": "2026-12-01T20:14:03.111048+00:00",
+      "retry_after_utc": "2026-12-02T20:14:03.111067+00:00"
     },
     "259cc2fb91e2": {
       "name": "LVO 2026 \u2013 Warhammer 40k Championships \u2013 Las Vegas Open",
