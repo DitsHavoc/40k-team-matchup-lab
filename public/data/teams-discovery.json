@@ -1,8 +1,19 @@
 {
-  "updated_at_utc": "2026-12-02T04:48:33.038195+00:00",
+  "updated_at_utc": "2026-12-03T09:16:17.726736+00:00",
   "source": "https://metascribe.gg/tournaments/?format=team&size=major",
   "pages_checked": 4,
   "candidates": [
+    {
+      "id": "1d21f7b1d902",
+      "name": "V GT Catalunya",
+      "event_date": "2026-11-28",
+      "players_reported": 265,
+      "teams_reported": 44,
+      "rules_version": "11.1.07",
+      "source_url": "https://metascribe.gg/tournaments/v-gt-catalunya/",
+      "event_format": "team",
+      "status": "candidate_not_imported"
+    },
     {
       "id": "b0579e05373f",
       "name": "Danmarksmesterskaberne i 40K for hold",

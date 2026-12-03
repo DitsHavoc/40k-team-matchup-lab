@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-03T03:50:15.371994+00:00",
+  "updated_at_utc": "2026-12-03T09:24:40.668561+00:00",
   "events": {
     "1819236fabb2": {
       "name": "GT BUNKERHAMMER XIV",
@@ -324,6 +324,19 @@
       "diagnostic": "Wrote public/data/teams-auto-8f597765a905.csv",
       "attempts": 1,
       "last_attempt_utc": "2026-11-20T08:53:50.528618+00:00",
+      "retry_after_utc": null
+    },
+    "1d21f7b1d902": {
+      "name": "V GT Catalunya",
+      "event_date": "2026-11-28",
+      "source_url": "https://metascribe.gg/tournaments/v-gt-catalunya/",
+      "import_succeeded": true,
+      "collection_status": "passed_structural_audit",
+      "published_records": 578,
+      "csv_path": "public/data/teams-auto-1d21f7b1d902.csv",
+      "diagnostic": "Wrote public/data/teams-auto-1d21f7b1d902.csv",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-03T09:24:40.668522+00:00",
       "retry_after_utc": null
     }
   },

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-03T03:50:18.759399+00:00",
-  "total_unique_games": 42511,
-  "total_source_rows": 48897,
+  "updated_at_utc": "2026-12-03T09:24:45.233836+00:00",
+  "total_unique_games": 43089,
+  "total_source_rows": 49475,
   "deduplicated": 0,
   "duplicate_tournaments_suppressed": 14,
   "duplicate_tournament_rows_suppressed": 6386,
@@ -132,8 +132,8 @@
     },
     {
       "path": "data/warehouse-0005.csv",
-      "records": 2511,
-      "sha256": "3c8868e8bc3d64867412ce813c5e044b90a04412472f9bd3051c721d3332bb67"
+      "records": 3089,
+      "sha256": "c237d10e7efb482ef66450535f528fcbe1c5e5cc7fbf6e62268f2132eb07da92"
     }
   ],
   "sources": [
@@ -206,6 +206,11 @@
       "path": "public/data/singles-auto-5f94c6bcb03e.csv",
       "event_name": "Warhammer 40000 Grand Tournament: Warhammer Open Atlanta",
       "accepted_unique": 637
+    },
+    {
+      "path": "public/data/teams-auto-1d21f7b1d902.csv",
+      "event_name": "V GT Catalunya",
+      "accepted_unique": 578
     },
     {
       "path": "public/data/singles-auto-48cb008694fe.csv",
