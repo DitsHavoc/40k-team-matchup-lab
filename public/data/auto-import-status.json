@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-09T16:31:41.450803+00:00",
+  "updated_at_utc": "2026-12-10T09:26:31.010621+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -1119,6 +1119,19 @@
       "diagnostic": "Wrote public/data/singles-auto-e50f2877a2aa.csv",
       "attempts": 1,
       "last_attempt_utc": "2026-11-25T23:43:14.683744+00:00",
+      "retry_after_utc": null
+    },
+    "3b3a03e12bc8": {
+      "name": "Feliz Exterminatus V",
+      "event_date": "2026-12-05",
+      "source_url": "https://metascribe.gg/tournaments/feliz-exterminatus-v/",
+      "import_succeeded": true,
+      "collection_status": "passed_structural_audit",
+      "published_records": 187,
+      "csv_path": "public/data/singles-auto-3b3a03e12bc8.csv",
+      "diagnostic": "Wrote public/data/singles-auto-3b3a03e12bc8.csv",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-10T09:26:31.010578+00:00",
       "retry_after_utc": null
     }
   },

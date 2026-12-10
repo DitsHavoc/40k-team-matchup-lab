@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-10T04:25:11.787201+00:00",
-  "total_unique_games": 43260,
-  "total_source_rows": 49646,
+  "updated_at_utc": "2026-12-10T09:26:34.543616+00:00",
+  "total_unique_games": 43447,
+  "total_source_rows": 49833,
   "deduplicated": 0,
   "duplicate_tournaments_suppressed": 14,
   "duplicate_tournament_rows_suppressed": 6386,
@@ -132,8 +132,8 @@
     },
     {
       "path": "data/warehouse-0005.csv",
-      "records": 3260,
-      "sha256": "f7e3186ac0f8c606fa1142f1d5d19c8087152f4c44989a3090626ba2a37964bf"
+      "records": 3447,
+      "sha256": "ecf5329980f74bf5a10ed0fb0883f12d51513fb43f1ce183ac7041a941a8aeca"
     }
   ],
   "sources": [
@@ -546,6 +546,11 @@
       "path": "public/data/singles-auto-b0ef2c5f6fe5.csv",
       "event_name": "BOISE CUP 40k 2026",
       "accepted_unique": 189
+    },
+    {
+      "path": "public/data/singles-auto-3b3a03e12bc8.csv",
+      "event_name": "Feliz Exterminatus V",
+      "accepted_unique": 187
     },
     {
       "path": "public/data/singles-auto-0ebb69d4f13e.csv",
