@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-09T17:55:36.948945+00:00",
-  "total_unique_games": 43089,
-  "total_source_rows": 49475,
+  "updated_at_utc": "2026-12-10T04:25:11.787201+00:00",
+  "total_unique_games": 43260,
+  "total_source_rows": 49646,
   "deduplicated": 0,
   "duplicate_tournaments_suppressed": 14,
   "duplicate_tournament_rows_suppressed": 6386,
@@ -132,8 +132,8 @@
     },
     {
       "path": "data/warehouse-0005.csv",
-      "records": 3089,
-      "sha256": "c237d10e7efb482ef66450535f528fcbe1c5e5cc7fbf6e62268f2132eb07da92"
+      "records": 3260,
+      "sha256": "f7e3186ac0f8c606fa1142f1d5d19c8087152f4c44989a3090626ba2a37964bf"
     }
   ],
   "sources": [
@@ -590,6 +590,11 @@
     {
       "path": "public/data/singles-auto-de3e89b1d1e4.csv",
       "event_name": "KREFELD MAJOR 40k 2026",
+      "accepted_unique": 171
+    },
+    {
+      "path": "public/data/teams-auto-153cfd0520c3.csv",
+      "event_name": "II GT de Navarra",
       "accepted_unique": 171
     },
     {

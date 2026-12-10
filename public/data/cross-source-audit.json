@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-09T18:47:02.451222+00:00",
+  "updated_at_utc": "2026-12-10T04:25:08.997570+00:00",
   "published_files_audited": [
     {
       "file": "challengers-cup-2026.csv",
@@ -410,6 +410,10 @@
       "rows": 299
     },
     {
+      "file": "teams-auto-153cfd0520c3.csv",
+      "rows": 171
+    },
+    {
       "file": "teams-auto-1819236fabb2.csv",
       "rows": 534
     },
@@ -526,7 +530,7 @@
       "rows": 1288
     }
   ],
-  "total_rows_checked": 49457,
+  "total_rows_checked": 49628,
   "cross_file_same_event_duplicates": [
     {
       "kind": "same_named_event_same_game",
