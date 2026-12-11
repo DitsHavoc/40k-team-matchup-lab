@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T07:34:21.798013+00:00",
+  "updated_at_utc": "2026-12-11T18:35:33.116552+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -506,9 +506,9 @@
       "published_records": 0,
       "csv_path": null,
       "diagnostic": "Import failed No published event meta version; cannot prove edition",
-      "attempts": 5,
-      "last_attempt_utc": "2026-12-08T13:37:19.218624+00:00",
-      "retry_after_utc": "2026-12-11T13:37:19.218647+00:00"
+      "attempts": 6,
+      "last_attempt_utc": "2026-12-11T18:35:33.116507+00:00",
+      "retry_after_utc": "2026-12-14T18:35:33.116525+00:00"
     },
     "259cc2fb91e2": {
       "name": "LVO 2026 \u2013 Warhammer 40k Championships \u2013 Las Vegas Open",
