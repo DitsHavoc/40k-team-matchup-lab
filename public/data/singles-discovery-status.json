@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-12T02:22:34.868292+00:00",
+  "updated_at_utc": "2026-12-12T17:58:28.739500+00:00",
   "status": "success",
-  "new_candidate_events": 77,
-  "candidate_events": 90,
+  "new_candidate_events": 78,
+  "candidate_events": 91,
   "issues": [
     "Page https://metascribe.gg/tournaments/page/2/?format=individual&size=super: 404 Client Error: Not Found for url: https://metascribe.gg/tournaments/page/2/?format=individual&size=super"
   ]
