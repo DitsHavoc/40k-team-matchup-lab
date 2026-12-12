@@ -1,8 +1,18 @@
 {
-  "updated_at_utc": "2026-12-11T07:34:21.721563+00:00",
+  "updated_at_utc": "2026-12-12T02:22:34.856219+00:00",
   "source": "https://metascribe.gg/tournaments/?format=individual&size=major",
   "pages_checked": 4,
   "candidates": [
+    {
+      "id": "881811c3f8df",
+      "name": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+      "event_date": "2026-12-05",
+      "players_reported": 166,
+      "rules_version": "11.1.07",
+      "source_url": "https://metascribe.gg/tournaments/the-bedfordshire-40k-super-major/",
+      "event_format": "singles",
+      "status": "candidate_not_imported"
+    },
     {
       "id": "3b3a03e12bc8",
       "name": "Feliz Exterminatus V",

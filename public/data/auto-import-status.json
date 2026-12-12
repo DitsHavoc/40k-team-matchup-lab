@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T18:35:33.116552+00:00",
+  "updated_at_utc": "2026-12-12T02:27:33.799633+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -1132,6 +1132,19 @@
       "diagnostic": "Wrote public/data/singles-auto-3b3a03e12bc8.csv",
       "attempts": 1,
       "last_attempt_utc": "2026-12-10T09:26:31.010578+00:00",
+      "retry_after_utc": null
+    },
+    "881811c3f8df": {
+      "name": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+      "event_date": "2026-12-05",
+      "source_url": "https://metascribe.gg/tournaments/the-bedfordshire-40k-super-major/",
+      "import_succeeded": true,
+      "collection_status": "passed_structural_audit",
+      "published_records": 386,
+      "csv_path": "public/data/singles-auto-881811c3f8df.csv",
+      "diagnostic": "Wrote public/data/singles-auto-881811c3f8df.csv",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-12T02:27:33.799578+00:00",
       "retry_after_utc": null
     }
   },

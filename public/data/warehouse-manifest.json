@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-11T18:35:35.837790+00:00",
-  "total_unique_games": 43447,
-  "total_source_rows": 49833,
+  "updated_at_utc": "2026-12-12T02:27:36.901299+00:00",
+  "total_unique_games": 43833,
+  "total_source_rows": 50219,
   "deduplicated": 0,
   "duplicate_tournaments_suppressed": 14,
   "duplicate_tournament_rows_suppressed": 6386,
@@ -132,8 +132,8 @@
     },
     {
       "path": "data/warehouse-0005.csv",
-      "records": 3447,
-      "sha256": "ecf5329980f74bf5a10ed0fb0883f12d51513fb43f1ce183ac7041a941a8aeca"
+      "records": 3833,
+      "sha256": "06e7f1481e52dafffcbc55dcc72a373689b761f927505c4bd7f12aaab3cecf64"
     }
   ],
   "sources": [
@@ -276,6 +276,11 @@
       "path": "public/data/singles-auto-14b7ff846d71.csv",
       "event_name": "Fantasia Fanatic L 40k",
       "accepted_unique": 391
+    },
+    {
+      "path": "public/data/singles-auto-881811c3f8df.csv",
+      "event_name": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+      "accepted_unique": 386
     },
     {
       "path": "public/data/singles-auto-50675d219405.csv",
