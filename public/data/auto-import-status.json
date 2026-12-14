@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-14T00:46:23.282643+00:00",
+  "updated_at_utc": "2026-12-14T19:03:04.614715+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -1145,6 +1145,32 @@
       "diagnostic": "Wrote public/data/singles-auto-881811c3f8df.csv",
       "attempts": 1,
       "last_attempt_utc": "2026-12-12T02:27:33.799578+00:00",
+      "retry_after_utc": null
+    },
+    "808ff234e8fb": {
+      "name": "Mad Alpacalypse 2026 Warhammer 40k Major",
+      "event_date": "2026-12-12",
+      "source_url": "https://metascribe.gg/tournaments/mad-alpacalypse-2026-warhammer-40k-major/",
+      "import_succeeded": true,
+      "collection_status": "passed_structural_audit",
+      "published_records": 222,
+      "csv_path": "public/data/singles-auto-808ff234e8fb.csv",
+      "diagnostic": "Wrote public/data/singles-auto-808ff234e8fb.csv",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-14T19:00:41.160200+00:00",
+      "retry_after_utc": null
+    },
+    "fbad15aeccc9": {
+      "name": "Rise of the Empire 2026",
+      "event_date": "2026-12-12",
+      "source_url": "https://metascribe.gg/tournaments/rise-of-the-empire-2026/",
+      "import_succeeded": true,
+      "collection_status": "passed_structural_audit",
+      "published_records": 172,
+      "csv_path": "public/data/singles-auto-fbad15aeccc9.csv",
+      "diagnostic": "Wrote public/data/singles-auto-fbad15aeccc9.csv",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-14T19:03:04.614683+00:00",
       "retry_after_utc": null
     }
   },

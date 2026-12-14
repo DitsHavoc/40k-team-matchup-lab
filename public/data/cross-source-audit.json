@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-14T15:56:36.037903+00:00",
+  "updated_at_utc": "2026-12-14T19:03:05.372797+00:00",
   "published_files_audited": [
     {
       "file": "challengers-cup-2026.csv",
@@ -214,6 +214,10 @@
       "rows": 288
     },
     {
+      "file": "singles-auto-808ff234e8fb.csv",
+      "rows": 222
+    },
+    {
       "file": "singles-auto-841f9df70ad3.csv",
       "rows": 192
     },
@@ -356,6 +360,10 @@
     {
       "file": "singles-auto-fafc75c004c6.csv",
       "rows": 178
+    },
+    {
+      "file": "singles-auto-fbad15aeccc9.csv",
+      "rows": 172
     },
     {
       "file": "singles-auto-fc4279f22610.csv",
@@ -538,7 +546,7 @@
       "rows": 1288
     }
   ],
-  "total_rows_checked": 50201,
+  "total_rows_checked": 50595,
   "cross_file_same_event_duplicates": [
     {
       "kind": "same_named_event_same_game",

@@ -1,8 +1,28 @@
 {
-  "updated_at_utc": "2026-12-14T00:46:23.195703+00:00",
+  "updated_at_utc": "2026-12-14T18:58:04.569533+00:00",
   "source": "https://metascribe.gg/tournaments/?format=individual&size=major",
   "pages_checked": 4,
   "candidates": [
+    {
+      "id": "808ff234e8fb",
+      "name": "Mad Alpacalypse 2026 Warhammer 40k Major",
+      "event_date": "2026-12-12",
+      "players_reported": 81,
+      "rules_version": "11.1.07",
+      "source_url": "https://metascribe.gg/tournaments/mad-alpacalypse-2026-warhammer-40k-major/",
+      "event_format": "singles",
+      "status": "candidate_not_imported"
+    },
+    {
+      "id": "fbad15aeccc9",
+      "name": "Rise of the Empire 2026",
+      "event_date": "2026-12-12",
+      "players_reported": 74,
+      "rules_version": "11.1.07",
+      "source_url": "https://metascribe.gg/tournaments/rise-of-the-empire-2026/",
+      "event_format": "singles",
+      "status": "candidate_not_imported"
+    },
     {
       "id": "881811c3f8df",
       "name": "THE BEDFORDSHIRE 40K SUPER MAJOR",

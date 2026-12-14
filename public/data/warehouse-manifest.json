@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-14T15:56:38.057419+00:00",
-  "total_unique_games": 43833,
-  "total_source_rows": 50219,
+  "updated_at_utc": "2026-12-14T19:03:08.594469+00:00",
+  "total_unique_games": 44227,
+  "total_source_rows": 50613,
   "deduplicated": 0,
   "duplicate_tournaments_suppressed": 14,
   "duplicate_tournament_rows_suppressed": 6386,
@@ -132,8 +132,8 @@
     },
     {
       "path": "data/warehouse-0005.csv",
-      "records": 3833,
-      "sha256": "06e7f1481e52dafffcbc55dcc72a373689b761f927505c4bd7f12aaab3cecf64"
+      "records": 4227,
+      "sha256": "e7db2f15fc293ceeb37d3c280c2ed9e517fded2d1c99d085670aab4c13261a81"
     }
   ],
   "sources": [
@@ -478,6 +478,11 @@
       "accepted_unique": 226
     },
     {
+      "path": "public/data/singles-auto-808ff234e8fb.csv",
+      "event_name": "Mad Alpacalypse 2026 Warhammer 40k Major",
+      "accepted_unique": 222
+    },
+    {
       "path": "public/data/singles-auto-4ccb5264a2c0.csv",
       "event_name": "WH40k Ropecon GT 2026",
       "accepted_unique": 214
@@ -596,6 +601,11 @@
       "path": "public/data/teams-auto-9328a5149d4e.csv",
       "event_name": "New Mexico\u2019s 5v5 Teams Tournament Hosted by Pile of Games",
       "accepted_unique": 175
+    },
+    {
+      "path": "public/data/singles-auto-fbad15aeccc9.csv",
+      "event_name": "Rise of the Empire 2026",
+      "accepted_unique": 172
     },
     {
       "path": "public/data/singles-auto-de3e89b1d1e4.csv",
