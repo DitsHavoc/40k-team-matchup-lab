@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-15T15:22:13.693068+00:00",
+  "updated_at_utc": "2026-12-15T22:02:13.818685+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -506,9 +506,9 @@
       "published_records": 0,
       "csv_path": null,
       "diagnostic": "Import failed No published event meta version; cannot prove edition",
-      "attempts": 6,
-      "last_attempt_utc": "2026-12-11T18:35:33.116507+00:00",
-      "retry_after_utc": "2026-12-14T18:35:33.116525+00:00"
+      "attempts": 7,
+      "last_attempt_utc": "2026-12-15T22:02:13.818615+00:00",
+      "retry_after_utc": "2026-12-18T22:02:13.818638+00:00"
     },
     "259cc2fb91e2": {
       "name": "LVO 2026 \u2013 Warhammer 40k Championships \u2013 Las Vegas Open",
@@ -1172,6 +1172,19 @@
       "attempts": 1,
       "last_attempt_utc": "2026-12-14T19:03:04.614683+00:00",
       "retry_after_utc": null
+    },
+    "b6bed25c9a45": {
+      "name": "Warhammer 40000 \u2013 2026 World Championships of Warhammer",
+      "event_date": "2026-12-03",
+      "source_url": "https://metascribe.gg/tournaments/warhammer-40000-2026-world-championships-of-warhammer/",
+      "import_succeeded": false,
+      "collection_status": "failed_not_published",
+      "published_records": 0,
+      "csv_path": null,
+      "diagnostic": "Import failed Insufficient event player roster",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-15T22:02:09.157082+00:00",
+      "retry_after_utc": "2026-12-16T04:02:09.157104+00:00"
     }
   },
   "note": "Only structurally audited game-level records enter the live site; candidate standings never count as games."
