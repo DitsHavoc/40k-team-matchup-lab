@@ -1,9 +1,6 @@
 {
-  "updated_at_utc": "2026-12-17T19:40:32.317392+00:00",
-  "status": "success",
-  "new_candidate_events": 80,
-  "candidate_events": 93,
-  "issues": [
-    "Page https://metascribe.gg/tournaments/page/2/?format=individual&size=super: 404 Client Error: Not Found for url: https://metascribe.gg/tournaments/page/2/?format=individual&size=super"
-  ]
+  "updated_at_utc": "2026-12-18T00:25:54.026014+00:00",
+  "status": "failed",
+  "reason": "HTTPSConnectionPool(host='metascribe.gg', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='metascribe.gg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "note": "Previous verified event-game CSVs are unaffected; failed discovery must not be counted."
 }
