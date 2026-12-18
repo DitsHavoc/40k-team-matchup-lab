@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T08:40:47.846310+00:00",
+  "updated_at_utc": "2026-12-18T09:30:41.586601+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -1185,6 +1185,32 @@
       "attempts": 2,
       "last_attempt_utc": "2026-12-18T08:40:47.846242+00:00",
       "retry_after_utc": "2026-12-18T20:40:47.846265+00:00"
+    },
+    "bbd628c62cc8": {
+      "name": "Everwinter 2026: Warhammer 40K",
+      "event_date": "2026-12-11",
+      "source_url": "https://metascribe.gg/tournaments/everwinter-2026-warhammer-40k/",
+      "import_succeeded": true,
+      "collection_status": "passed_structural_audit",
+      "published_records": 423,
+      "csv_path": "public/data/singles-auto-bbd628c62cc8.csv",
+      "diagnostic": "Wrote public/data/singles-auto-bbd628c62cc8.csv",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-18T09:28:08.935329+00:00",
+      "retry_after_utc": null
+    },
+    "87dc30e3189a": {
+      "name": "Warhammer 40000 Bangkok Grand Tournament Winter 2026",
+      "event_date": "2026-12-12",
+      "source_url": "https://metascribe.gg/tournaments/warhammer-40000-bangkok-grand-tournament-winter-2026/",
+      "import_succeeded": true,
+      "collection_status": "passed_structural_audit",
+      "published_records": 230,
+      "csv_path": "public/data/singles-auto-87dc30e3189a.csv",
+      "diagnostic": "Wrote public/data/singles-auto-87dc30e3189a.csv",
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-18T09:30:41.586561+00:00",
+      "retry_after_utc": null
     }
   },
   "note": "Only structurally audited game-level records enter the live site; candidate standings never count as games."

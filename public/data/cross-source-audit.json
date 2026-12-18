@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T08:40:48.345558+00:00",
+  "updated_at_utc": "2026-12-18T09:30:42.109058+00:00",
   "published_files_audited": [
     {
       "file": "challengers-cup-2026.csv",
@@ -230,6 +230,10 @@
       "rows": 68
     },
     {
+      "file": "singles-auto-87dc30e3189a.csv",
+      "rows": 225
+    },
+    {
       "file": "singles-auto-881811c3f8df.csv",
       "rows": 386
     },
@@ -276,6 +280,10 @@
     {
       "file": "singles-auto-b0ef2c5f6fe5.csv",
       "rows": 189
+    },
+    {
+      "file": "singles-auto-bbd628c62cc8.csv",
+      "rows": 423
     },
     {
       "file": "singles-auto-beb5d2c60dea.csv",
@@ -546,7 +554,7 @@
       "rows": 1288
     }
   ],
-  "total_rows_checked": 50595,
+  "total_rows_checked": 51243,
   "cross_file_same_event_duplicates": [
     {
       "kind": "same_named_event_same_game",
@@ -3380,6 +3388,31 @@
     {
       "file": "singles-auto-259cc2fb91e2.csv",
       "line": 1832,
+      "issue": "incomplete identity"
+    },
+    {
+      "file": "singles-auto-87dc30e3189a.csv",
+      "line": 94,
+      "issue": "incomplete identity"
+    },
+    {
+      "file": "singles-auto-87dc30e3189a.csv",
+      "line": 119,
+      "issue": "incomplete identity"
+    },
+    {
+      "file": "singles-auto-87dc30e3189a.csv",
+      "line": 142,
+      "issue": "incomplete identity"
+    },
+    {
+      "file": "singles-auto-87dc30e3189a.csv",
+      "line": 207,
+      "issue": "incomplete identity"
+    },
+    {
+      "file": "singles-auto-87dc30e3189a.csv",
+      "line": 231,
       "issue": "incomplete identity"
     },
     {

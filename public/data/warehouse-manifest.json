@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-18T08:40:50.523619+00:00",
-  "total_unique_games": 44227,
-  "total_source_rows": 50613,
+  "updated_at_utc": "2026-12-18T09:30:44.192461+00:00",
+  "total_unique_games": 44880,
+  "total_source_rows": 51266,
   "deduplicated": 0,
   "duplicate_tournaments_suppressed": 14,
   "duplicate_tournament_rows_suppressed": 6386,
@@ -132,8 +132,8 @@
     },
     {
       "path": "data/warehouse-0005.csv",
-      "records": 4227,
-      "sha256": "e7db2f15fc293ceeb37d3c280c2ed9e517fded2d1c99d085670aab4c13261a81"
+      "records": 4880,
+      "sha256": "8912cabbb0ad02a2c84ecc31863347418d37d0b85c6f9a42b863a8250f70037d"
     }
   ],
   "sources": [
@@ -266,6 +266,11 @@
       "path": "public/data/singles-auto-ca7e9ec865ab.csv",
       "event_name": "PATH TO GLORY \u2013 OPEN 2026",
       "accepted_unique": 424
+    },
+    {
+      "path": "public/data/singles-auto-bbd628c62cc8.csv",
+      "event_name": "Everwinter 2026: Warhammer 40K",
+      "accepted_unique": 423
     },
     {
       "path": "public/data/teams-auto-589923493fce.csv",
@@ -446,6 +451,11 @@
       "path": "public/data/singles-auto-8e294ce14e64.csv",
       "event_name": "Ratcon 2026",
       "accepted_unique": 231
+    },
+    {
+      "path": "public/data/singles-auto-87dc30e3189a.csv",
+      "event_name": "Warhammer 40000 Bangkok Grand Tournament Winter 2026",
+      "accepted_unique": 230
     },
     {
       "path": "public/data/teams-auto-ac88494ecd47.csv",

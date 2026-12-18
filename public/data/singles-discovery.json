@@ -1,14 +1,24 @@
 {
-  "updated_at_utc": "2026-12-17T19:40:32.257947+00:00",
+  "updated_at_utc": "2026-12-18T09:24:44.054991+00:00",
   "source": "https://metascribe.gg/tournaments/?format=individual&size=major",
   "pages_checked": 4,
   "candidates": [
+    {
+      "id": "87dc30e3189a",
+      "name": "Warhammer 40000 Bangkok Grand Tournament Winter 2026",
+      "event_date": "2026-12-12",
+      "players_reported": 95,
+      "rules_version": "11.1.06",
+      "source_url": "https://metascribe.gg/tournaments/warhammer-40000-bangkok-grand-tournament-winter-2026/",
+      "event_format": "singles",
+      "status": "candidate_not_imported"
+    },
     {
       "id": "808ff234e8fb",
       "name": "Mad Alpacalypse 2026 Warhammer 40k Major",
       "event_date": "2026-12-12",
       "players_reported": 81,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/mad-alpacalypse-2026-warhammer-40k-major/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -18,8 +28,18 @@
       "name": "Rise of the Empire 2026",
       "event_date": "2026-12-12",
       "players_reported": 74,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/rise-of-the-empire-2026/",
+      "event_format": "singles",
+      "status": "candidate_not_imported"
+    },
+    {
+      "id": "bbd628c62cc8",
+      "name": "Everwinter 2026: Warhammer 40K",
+      "event_date": "2026-12-11",
+      "players_reported": 127,
+      "rules_version": "11.1.06",
+      "source_url": "https://metascribe.gg/tournaments/everwinter-2026-warhammer-40k/",
       "event_format": "singles",
       "status": "candidate_not_imported"
     },
@@ -28,7 +48,7 @@
       "name": "THE BEDFORDSHIRE 40K SUPER MAJOR",
       "event_date": "2026-12-05",
       "players_reported": 166,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/the-bedfordshire-40k-super-major/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -38,7 +58,7 @@
       "name": "Feliz Exterminatus V",
       "event_date": "2026-12-05",
       "players_reported": 77,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/feliz-exterminatus-v/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -48,7 +68,7 @@
       "name": "Warhammer 40000 \u2013 2026 World Championships of Warhammer",
       "event_date": "2026-12-03",
       "players_reported": 1002,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/warhammer-40000-2026-world-championships-of-warhammer/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -58,7 +78,7 @@
       "name": "Fantasia Fanatic L 40k",
       "event_date": "2026-11-21",
       "players_reported": 160,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/fantasia-fanatic-l-40k/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -68,7 +88,7 @@
       "name": "Broadsword Wargaming 40K Seasonal Major X",
       "event_date": "2026-11-21",
       "players_reported": 99,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/broadsword-wargaming-40k-seasonal-major-x/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -78,7 +98,7 @@
       "name": "The Standoff 2026",
       "event_date": "2026-11-21",
       "players_reported": 87,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/the-standoff-2026/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -88,7 +108,7 @@
       "name": "RenegadeOpen2026 \u2013 40K GT",
       "event_date": "2026-11-21",
       "players_reported": 84,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/renegadeopen2026-40k-gt/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -98,7 +118,7 @@
       "name": "Art of War UK Winter GT",
       "event_date": "2026-11-21",
       "players_reported": 70,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/art-of-war-uk-winter-gt/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -108,7 +128,7 @@
       "name": "Warhammer 40000 Grand Tournament: Warhammer Open Atlanta",
       "event_date": "2026-11-20",
       "players_reported": 175,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/warhammer-40000-grand-tournament-warhammer-open-atlanta/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -118,7 +138,7 @@
       "name": "Warhammer 40000 Grand Tournament \u2013 Kempton Park",
       "event_date": "2026-11-14",
       "players_reported": 121,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/warhammer-40000-grand-tournament-kempton-park/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -128,7 +148,7 @@
       "name": "The Autumn I. T. T. \u2013 INTERNATIONAL TEAM TOURNAMENT \u2013 November",
       "event_date": "2026-11-14",
       "players_reported": 107,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/the-autumn-i-t-t-international-team-tournament-november-3/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -168,7 +188,7 @@
       "name": "OGRE 2026 Open du Grand Est 4\u00e8me EDITION",
       "event_date": "2026-11-07",
       "players_reported": 100,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/ogre-2026-open-du-grand-est-4eme-edition/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -178,7 +198,7 @@
       "name": "SSG & MM Shuffle Wars IV: Makari\u2019s Hope",
       "event_date": "2026-11-07",
       "players_reported": 79,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/ssg-mm-shuffle-wars-iv-makaris-hope/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -278,7 +298,7 @@
       "name": "The California Cup 2026 \u2013 Warhammer 40K",
       "event_date": "2026-11-06",
       "players_reported": 150,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/the-california-cup-2026-warhammer-40k/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -288,7 +308,7 @@
       "name": "Calling the Banners 2026",
       "event_date": "2026-10-30",
       "players_reported": 67,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/calling-the-banners-2026/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -298,7 +318,7 @@
       "name": "THE COVENTRY 40K : 2-Day",
       "event_date": "2026-10-24",
       "players_reported": 110,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/the-coventry-40k-2-day-3/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -308,7 +328,7 @@
       "name": "THE COVENTRY 40K : 3-Day",
       "event_date": "2026-10-23",
       "players_reported": 142,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/the-coventry-40k-3-day-3/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -318,7 +338,7 @@
       "name": "Alba GT 2026",
       "event_date": "2026-10-17",
       "players_reported": 100,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/alba-gt-2026/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -328,7 +348,7 @@
       "name": "Rumble on the Rivers 40k GT 2026",
       "event_date": "2026-10-17",
       "players_reported": 93,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/rumble-on-the-rivers-40k-gt-2026/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -338,7 +358,7 @@
       "name": "Bloodshed Bay Two",
       "event_date": "2026-10-17",
       "players_reported": 82,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/bloodshed-bay-two/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -348,7 +368,7 @@
       "name": "That 6++ Grand Tournament: South 2026",
       "event_date": "2026-10-17",
       "players_reported": 74,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/that-6-grand-tournament-south-2026/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -358,7 +378,7 @@
       "name": "Ratcon 2026",
       "event_date": "2026-10-16",
       "players_reported": 94,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/ratcon-2026/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -368,7 +388,7 @@
       "name": "Denver 40K Fight Club Oct. Open \u201826",
       "event_date": "2026-10-10",
       "players_reported": 105,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/denver-40k-fight-club-oct-open-26/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -378,7 +398,7 @@
       "name": "Rook\u2019s 40k Open 2026",
       "event_date": "2026-10-10",
       "players_reported": 78,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/rooks-40k-open-2026/",
       "event_format": "singles",
       "status": "candidate_not_imported"
@@ -388,7 +408,7 @@
       "name": "BFS GT 2026 Super Major 3 Days",
       "event_date": "2026-10-09",
       "players_reported": 131,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/bfs-gt-2026-super-major-3-days/",
       "event_format": "singles",
       "status": "candidate_not_imported"
