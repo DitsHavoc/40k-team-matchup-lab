@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-17T18:32:34.605822+00:00",
+  "updated_at_utc": "2026-12-18T14:10:44.004572+00:00",
   "source": "https://metascribe.gg/tournaments/?format=team&size=major",
   "pages_checked": 4,
   "candidates": [
@@ -9,7 +9,7 @@
       "event_date": "2026-12-05",
       "players_reported": 104,
       "teams_reported": 26,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/ii-gt-de-navarra/",
       "event_format": "team",
       "status": "candidate_not_imported"
@@ -20,7 +20,7 @@
       "event_date": "2026-11-28",
       "players_reported": 265,
       "teams_reported": 44,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/v-gt-catalunya/",
       "event_format": "team",
       "status": "candidate_not_imported"
@@ -31,7 +31,7 @@
       "event_date": "2026-11-14",
       "players_reported": 2026,
       "teams_reported": 240,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/danmarksmesterskaberne-i-40k-for-hold-2026/",
       "event_format": "team",
       "status": "candidate_not_imported"
@@ -53,7 +53,7 @@
       "event_date": "2026-11-13",
       "players_reported": 112,
       "teams_reported": 14,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/ntl-8-player-championship-venue-update/",
       "event_format": "team",
       "status": "candidate_not_imported"
@@ -97,7 +97,7 @@
       "event_date": "2026-11-07",
       "players_reported": 110,
       "teams_reported": 22,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/onslaught-team-open/",
       "event_format": "team",
       "status": "candidate_not_imported"
@@ -108,7 +108,7 @@
       "event_date": "2026-10-31",
       "players_reported": 144,
       "teams_reported": 24,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/october-super-6s/",
       "event_format": "team",
       "status": "candidate_not_imported"
@@ -119,7 +119,7 @@
       "event_date": "2026-10-30",
       "players_reported": 2026,
       "teams_reported": 804,
-      "rules_version": "11.1.07",
+      "rules_version": "11.1.06",
       "source_url": "https://metascribe.gg/tournaments/gt-talavera-2026/",
       "event_format": "team",
       "status": "candidate_not_imported"
@@ -130,7 +130,7 @@
       "event_date": "2026-10-17",
       "players_reported": 2026,
       "teams_reported": 264,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/team-national-championship-2026/",
       "event_format": "team",
       "status": "candidate_not_imported"
@@ -141,7 +141,7 @@
       "event_date": "2026-10-17",
       "players_reported": 140,
       "teams_reported": 28,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/scottish-open-team-championship/",
       "event_format": "team",
       "status": "candidate_not_imported"
@@ -152,7 +152,7 @@
       "event_date": "2026-10-10",
       "players_reported": 228,
       "teams_reported": 38,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/gt-madrid-letania-del-oso/",
       "event_format": "team",
       "status": "candidate_not_imported"
@@ -163,7 +163,7 @@
       "event_date": "2026-10-09",
       "players_reported": 144,
       "teams_reported": 18,
-      "rules_version": "11.1.06",
+      "rules_version": "11.1.05",
       "source_url": "https://metascribe.gg/tournaments/south-pacific-8s-october-event/",
       "event_format": "team",
       "status": "candidate_not_imported"
@@ -273,7 +273,7 @@
       "event_date": "2026-09-12",
       "players_reported": 170,
       "teams_reported": 34,
-      "rules_version": "11.01.01",
+      "rules_version": "11.1.04",
       "source_url": "https://metascribe.gg/tournaments/v-gt-de-cordoba/",
       "event_format": "team",
       "status": "candidate_not_imported"
