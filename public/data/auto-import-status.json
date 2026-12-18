@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T00:25:54.113426+00:00",
+  "updated_at_utc": "2026-12-18T08:40:47.846310+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -1182,9 +1182,9 @@
       "published_records": 0,
       "csv_path": null,
       "diagnostic": "Import failed Insufficient event player roster",
-      "attempts": 1,
-      "last_attempt_utc": "2026-12-15T22:02:09.157082+00:00",
-      "retry_after_utc": "2026-12-16T04:02:09.157104+00:00"
+      "attempts": 2,
+      "last_attempt_utc": "2026-12-18T08:40:47.846242+00:00",
+      "retry_after_utc": "2026-12-18T20:40:47.846265+00:00"
     }
   },
   "note": "Only structurally audited game-level records enter the live site; candidate standings never count as games."
