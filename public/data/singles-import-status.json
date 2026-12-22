@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T15:56:01.252722+00:00",
+  "updated_at_utc": "2026-12-22T13:21:02.504509+00:00",
   "events": {
     "epsom-2026": {
       "collection_status": "passed_structural_audit",
@@ -30,25 +30,25 @@
       "diagnostic": "Wrote public/data/singles-uktc-manchester-2026.csv"
     },
     "uktc-coventry-3day-2026": {
-      "collection_status": "passed_structural_audit",
-      "import_succeeded": true,
+      "collection_status": "failed_or_previous_file_preserved",
+      "import_succeeded": false,
       "published_records": 534,
       "csv_path": "public/data/singles-uktc-coventry-3day-2026.csv",
-      "diagnostic": "Wrote public/data/singles-uktc-coventry-3day-2026.csv"
+      "diagnostic": "Import failed Event balance version mismatch: expected 11.1.07, source says 11.1.06"
     },
     "uktc-coventry-2day-2026": {
-      "collection_status": "passed_structural_audit",
-      "import_succeeded": true,
+      "collection_status": "failed_or_previous_file_preserved",
+      "import_succeeded": false,
       "published_records": 254,
       "csv_path": "public/data/singles-uktc-coventry-2day-2026.csv",
-      "diagnostic": "Wrote public/data/singles-uktc-coventry-2day-2026.csv"
+      "diagnostic": "Import failed Event balance version mismatch: expected 11.1.07, source says 11.1.06"
     },
     "october-rtt-2026": {
-      "collection_status": "passed_structural_audit",
-      "import_succeeded": true,
+      "collection_status": "failed_or_previous_file_preserved",
+      "import_succeeded": false,
       "published_records": 21,
       "csv_path": "public/data/singles-october-rtt-2026.csv",
-      "diagnostic": "Wrote public/data/singles-october-rtt-2026.csv"
+      "diagnostic": "Import failed Event balance version mismatch: expected 11.1.06, source says 11.1.05"
     },
     "kent-major-2026": {
       "collection_status": "passed_structural_audit",
@@ -58,11 +58,11 @@
       "diagnostic": "Wrote public/data/singles-kent-major-2026.csv"
     },
     "ratcon-2026": {
-      "collection_status": "passed_structural_audit",
-      "import_succeeded": true,
+      "collection_status": "failed_or_previous_file_preserved",
+      "import_succeeded": false,
       "published_records": 231,
       "csv_path": "public/data/singles-ratcon-2026.csv",
-      "diagnostic": "Wrote public/data/singles-ratcon-2026.csv"
+      "diagnostic": "Import failed Event balance version mismatch: expected 11.1.06, source says 11.1.05"
     },
     "lgt-2026": {
       "collection_status": "passed_structural_audit",
