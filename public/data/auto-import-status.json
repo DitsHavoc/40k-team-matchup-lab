@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21T22:31:00.372650+00:00",
+  "updated_at_utc": "2026-12-22T09:51:20.438787+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -499,16 +499,14 @@
     },
     "313ff27047ac": {
       "name": "The London Grand Tournament \u2013 40k Main Event (LGT 40k GT)",
-      "event_date": "2026-09-25",
-      "source_url": "https://metascribe.gg/tournaments/the-london-grand-tournament-40k-main-event-lgt-40k-gt/",
       "import_succeeded": false,
-      "collection_status": "failed_not_published",
+      "collection_status": "exception_not_published",
       "published_records": 0,
+      "diagnostic": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'scripts/import_metascribe_singles.py', '--candidate-id', '313ff27047ac']' timed out after 1500 seconds",
       "csv_path": null,
-      "diagnostic": "Import failed No published event meta version; cannot prove edition",
-      "attempts": 7,
-      "last_attempt_utc": "2026-12-15T22:02:13.818615+00:00",
-      "retry_after_utc": "2026-12-18T22:02:13.818638+00:00"
+      "attempts": 8,
+      "last_attempt_utc": "2026-12-22T09:51:16.957491+00:00",
+      "retry_after_utc": "2026-12-25T09:51:16.957511+00:00"
     },
     "259cc2fb91e2": {
       "name": "LVO 2026 \u2013 Warhammer 40k Championships \u2013 Las Vegas Open",
@@ -1182,9 +1180,9 @@
       "published_records": 0,
       "csv_path": null,
       "diagnostic": "Import failed Insufficient event player roster",
-      "attempts": 2,
-      "last_attempt_utc": "2026-12-18T08:40:47.846242+00:00",
-      "retry_after_utc": "2026-12-18T20:40:47.846265+00:00"
+      "attempts": 3,
+      "last_attempt_utc": "2026-12-22T09:51:20.438739+00:00",
+      "retry_after_utc": "2026-12-23T09:51:20.438759+00:00"
     },
     "bbd628c62cc8": {
       "name": "Everwinter 2026: Warhammer 40K",
