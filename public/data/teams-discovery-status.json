@@ -1,5 +1,8 @@
 {
-  "updated_at_utc": "2026-12-23T07:30:21.592338+00:00",
-  "status": "failed",
-  "reason": "403 Client Error: Forbidden for url: https://metascribe.gg/robots.txt"
+  "updated_at_utc": "2026-12-23T19:39:36.682697+00:00",
+  "status": "partial",
+  "candidate_events": 33,
+  "issues": [
+    "Page 3: 404 Client Error: Not Found for url: https://metascribe.gg/tournaments/page/2/?format=team&size=super"
+  ]
 }
