@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T19:59:20.150274+00:00",
+  "updated_at_utc": "2026-12-23T07:30:21.592338+00:00",
   "status": "failed",
-  "reason": "HTTPSConnectionPool(host='metascribe.gg', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='metascribe.gg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  "reason": "403 Client Error: Forbidden for url: https://metascribe.gg/robots.txt"
 }
