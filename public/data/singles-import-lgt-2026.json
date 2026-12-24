@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-17T13:27:12.578168+00:00",
+  "updated_at_utc": "2026-12-24T14:33:30.169287+00:00",
   "events": {
     "lgt-2026": {
-      "collection_status": "failed_or_previous_file_preserved",
-      "import_succeeded": false,
+      "collection_status": "passed_structural_audit",
+      "import_succeeded": true,
       "published_records": 2519,
       "csv_path": "public/data/singles-lgt-2026.csv",
-      "diagnostic": "Import failed No published event meta version; cannot prove edition"
+      "diagnostic": "Wrote public/data/singles-lgt-2026.csv"
     }
   },
   "note": "Independent large-event import validation; game CSV is published only after source and score audits."
