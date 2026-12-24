@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-24T10:05:37.693952+00:00",
+  "updated_at_utc": "2026-12-24T19:37:13.355098+00:00",
   "total_unique_games": 44880,
   "total_source_rows": 51266,
   "deduplicated": 0,
@@ -123,7 +123,7 @@
     {
       "path": "data/warehouse-0003.csv",
       "records": 10000,
-      "sha256": "8e254912009f4f37c03e2b21afe5e380fb345d69e44437e311e4b09dfbcb7c51"
+      "sha256": "52e8ee4049748faa038382333ffed038fa01d8a3eb8a2862a5c9a56557ab9037"
     },
     {
       "path": "data/warehouse-0004.csv",
