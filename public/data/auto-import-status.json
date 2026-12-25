@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T01:14:07.070030+00:00",
+  "updated_at_utc": "2026-12-25T09:24:28.230695+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -1180,9 +1180,9 @@
       "published_records": 0,
       "csv_path": null,
       "diagnostic": "Import failed Insufficient event player roster",
-      "attempts": 3,
-      "last_attempt_utc": "2026-12-22T09:51:20.438739+00:00",
-      "retry_after_utc": "2026-12-23T09:51:20.438759+00:00"
+      "attempts": 4,
+      "last_attempt_utc": "2026-12-25T09:24:28.230634+00:00",
+      "retry_after_utc": "2026-12-27T09:24:28.230658+00:00"
     },
     "bbd628c62cc8": {
       "name": "Everwinter 2026: Warhammer 40K",
