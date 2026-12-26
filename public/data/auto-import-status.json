@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T20:31:22.426207+00:00",
+  "updated_at_utc": "2026-12-26T01:10:12.056336+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -375,10 +375,10 @@
       "collection_status": "failed_not_published",
       "published_records": 0,
       "csv_path": null,
-      "diagnostic": "Import failed HTTPSConnectionPool(host='metascribe.gg', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='metascribe.gg', port=443): Failed to establish a new connection: [Errno 101] Network is",
-      "attempts": 14,
-      "last_attempt_utc": "2026-12-22T20:49:21.391512+00:00",
-      "retry_after_utc": "2026-12-25T20:49:21.391527+00:00"
+      "diagnostic": "Import failed Below minimum singles game coverage; no CSV written",
+      "attempts": 15,
+      "last_attempt_utc": "2026-12-26T01:05:50.018614+00:00",
+      "retry_after_utc": "2026-12-29T01:05:50.018634+00:00"
     },
     "18d4c90b241c": {
       "name": "Denver 40K Fight Club Oct. Open \u201826",
@@ -620,10 +620,10 @@
       "collection_status": "failed_not_published",
       "published_records": 0,
       "csv_path": null,
-      "diagnostic": "Import failed HTTPSConnectionPool(host='metascribe.gg', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='metascribe.gg', port=443): Failed to establish a new connection: [Errno 101] Network is",
-      "attempts": 14,
-      "last_attempt_utc": "2026-12-22T20:50:21.675859+00:00",
-      "retry_after_utc": "2026-12-25T20:50:21.675879+00:00"
+      "diagnostic": "Import failed Below minimum singles game coverage; no CSV written",
+      "attempts": 15,
+      "last_attempt_utc": "2026-12-26T01:08:07.380060+00:00",
+      "retry_after_utc": "2026-12-29T01:08:07.380081+00:00"
     },
     "3cdafecdcafe": {
       "name": "Denver 40K Fight Club Aug Open \u201826",
@@ -737,10 +737,10 @@
       "collection_status": "failed_not_published",
       "published_records": 0,
       "csv_path": null,
-      "diagnostic": "Import failed HTTPSConnectionPool(host='metascribe.gg', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='metascribe.gg', port=443): Failed to establish a new connection: [Errno 101] Network is",
-      "attempts": 14,
-      "last_attempt_utc": "2026-12-22T20:51:21.891761+00:00",
-      "retry_after_utc": "2026-12-25T20:51:21.891779+00:00"
+      "diagnostic": "Import failed Below minimum singles game coverage; no CSV written",
+      "attempts": 15,
+      "last_attempt_utc": "2026-12-26T01:10:12.056280+00:00",
+      "retry_after_utc": "2026-12-29T01:10:12.056299+00:00"
     },
     "c7097a0e8f0e": {
       "name": "Iowaaagh! Moose-tacular 2026",
