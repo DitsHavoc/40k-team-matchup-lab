@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T00:09:17.560362+00:00",
+  "updated_at_utc": "2026-12-29T10:20:11.733341+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -504,9 +504,9 @@
       "published_records": 0,
       "diagnostic": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'scripts/import_metascribe_singles.py', '--candidate-id', '313ff27047ac']' timed out after 1500 seconds",
       "csv_path": null,
-      "attempts": 8,
-      "last_attempt_utc": "2026-12-22T09:51:16.957491+00:00",
-      "retry_after_utc": "2026-12-25T09:51:16.957511+00:00"
+      "attempts": 9,
+      "last_attempt_utc": "2026-12-29T10:20:07.960608+00:00",
+      "retry_after_utc": "2027-01-01T10:20:07.960632+00:00"
     },
     "259cc2fb91e2": {
       "name": "LVO 2026 \u2013 Warhammer 40k Championships \u2013 Las Vegas Open",
@@ -1180,9 +1180,9 @@
       "published_records": 0,
       "csv_path": null,
       "diagnostic": "Import failed Insufficient event player roster",
-      "attempts": 4,
-      "last_attempt_utc": "2026-12-25T09:24:28.230634+00:00",
-      "retry_after_utc": "2026-12-27T09:24:28.230658+00:00"
+      "attempts": 5,
+      "last_attempt_utc": "2026-12-29T10:20:11.733288+00:00",
+      "retry_after_utc": "2027-01-01T10:20:11.733309+00:00"
     },
     "bbd628c62cc8": {
       "name": "Everwinter 2026: Warhammer 40K",
