@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-24T14:22:10.403779+00:00",
+  "updated_at_utc": "2026-12-31T14:44:52.576899+00:00",
   "events": {
     "lvo-2026": {
-      "collection_status": "passed_structural_audit",
-      "import_succeeded": true,
+      "collection_status": "failed_or_previous_file_preserved",
+      "import_succeeded": false,
       "published_records": 1831,
       "csv_path": "public/data/singles-lvo-2026.csv",
-      "diagnostic": "Wrote public/data/singles-lvo-2026.csv"
+      "diagnostic": "Import failed HTTPSConnectionPool(host='metascribe.gg', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='metascribe.gg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     }
   },
   "note": "Independent large-event import validation; game CSV is published only after source and score audits."
