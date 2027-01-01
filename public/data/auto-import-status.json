@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T10:05:54.871671+00:00",
+  "updated_at_utc": "2027-01-01T11:01:03.495684+00:00",
   "events": {
     "9d01b3f48ea0": {
       "name": "Madness in the middle",
@@ -376,9 +376,9 @@
       "published_records": 0,
       "csv_path": null,
       "diagnostic": "Import failed Below minimum singles game coverage; no CSV written",
-      "attempts": 16,
-      "last_attempt_utc": "2026-12-29T10:46:49.377721+00:00",
-      "retry_after_utc": "2027-01-01T10:46:49.377739+00:00"
+      "attempts": 17,
+      "last_attempt_utc": "2027-01-01T10:56:45.835687+00:00",
+      "retry_after_utc": "2027-01-04T10:56:45.835705+00:00"
     },
     "18d4c90b241c": {
       "name": "Denver 40K Fight Club Oct. Open \u201826",
@@ -621,9 +621,9 @@
       "published_records": 0,
       "csv_path": null,
       "diagnostic": "Import failed Below minimum singles game coverage; no CSV written",
-      "attempts": 16,
-      "last_attempt_utc": "2026-12-29T10:49:03.482230+00:00",
-      "retry_after_utc": "2027-01-01T10:49:03.482252+00:00"
+      "attempts": 17,
+      "last_attempt_utc": "2027-01-01T10:58:59.963402+00:00",
+      "retry_after_utc": "2027-01-04T10:58:59.963424+00:00"
     },
     "3cdafecdcafe": {
       "name": "Denver 40K Fight Club Aug Open \u201826",
@@ -738,9 +738,9 @@
       "published_records": 0,
       "csv_path": null,
       "diagnostic": "Import failed Below minimum singles game coverage; no CSV written",
-      "attempts": 16,
-      "last_attempt_utc": "2026-12-29T10:51:06.189567+00:00",
-      "retry_after_utc": "2027-01-01T10:51:06.189588+00:00"
+      "attempts": 17,
+      "last_attempt_utc": "2027-01-01T11:01:03.495628+00:00",
+      "retry_after_utc": "2027-01-04T11:01:03.495650+00:00"
     },
     "c7097a0e8f0e": {
       "name": "Iowaaagh! Moose-tacular 2026",
