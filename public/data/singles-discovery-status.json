@@ -1,9 +1,6 @@
 {
-  "updated_at_utc": "2027-01-01T21:39:52.052544+00:00",
-  "status": "success",
-  "new_candidate_events": 83,
-  "candidate_events": 95,
-  "issues": [
-    "Page https://metascribe.gg/tournaments/page/2/?format=individual&size=super: 404 Client Error: Not Found for url: https://metascribe.gg/tournaments/page/2/?format=individual&size=super"
-  ]
+  "updated_at_utc": "2027-01-02T10:11:33.771930+00:00",
+  "status": "failed",
+  "reason": "403 Client Error: Forbidden for url: https://metascribe.gg/robots.txt",
+  "note": "Previous verified event-game CSVs are unaffected; failed discovery must not be counted."
 }
